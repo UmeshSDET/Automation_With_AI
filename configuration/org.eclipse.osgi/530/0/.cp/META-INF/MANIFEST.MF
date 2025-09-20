@@ -1,0 +1,1185 @@
+Manifest-Version: 1.0
+Automatic-Module-Name: com.microsoft.copilot.eclipse.ui
+Bundle-SymbolicName: com.microsoft.copilot.eclipse.ui;singleton:=true
+Require-Bundle: com.microsoft.copilot.eclipse.core;bundle-version="0.1
+ 1.0",com.microsoft.copilot.eclipse.terminal.api;bundle-version="0.11.
+ 0",org.eclipse.ui.ide;bundle-version="3.22.100",org.eclipse.ui.workbe
+ nch.texteditor;bundle-version="3.17.300",org.eclipse.ui;bundle-versio
+ n="3.205.100",org.eclipse.ui.navigator;bundle-version="3.12.300",org.
+ eclipse.jface.text;bundle-version="3.25.0",org.eclipse.core.runtime;b
+ undle-version="[3.31.0,4.0.0)",org.eclipse.jdt.annotation;resolution:
+ =optional,org.eclipse.core.resources;bundle-version="3.20.100",org.ec
+ lipse.lsp4e;bundle-version="0.18.6",org.eclipse.lsp4j;bundle-version=
+ "0.22.0",org.apache.commons.lang3;bundle-version="3.14.0",org.eclipse
+ .core.net;bundle-version="1.5.300",org.eclipse.tm4e.ui;bundle-version
+ ="0.10.3",org.eclipse.tm4e.core;bundle-version="0.10.3",org.eclipse.t
+ m4e.registry;bundle-version="0.10.3",org.eclipse.mylyn.wikitext;bundl
+ e-version="4.2.0",org.eclipse.mylyn.wikitext.markdown;bundle-version=
+ "4.2.0",org.eclipse.mylyn.wikitext.ui;bundle-version="4.2.0",org.ecli
+ pse.core.databinding.observable;bundle-version="1.13.200",org.eclipse
+ .jface.databinding;bundle-version="1.15.200",com.google.gson;bundle-v
+ ersion="2.10.1",org.eclipse.compare;bundle-version="3.10.0",org.osgi.
+ service.event;bundle-version="1.4.1",org.eclipse.e4.core.services;bun
+ dle-version="2.4.300",org.eclipse.ui.intro;bundle-version="3.7.300";r
+ esolution:=optional,org.eclipse.ui.intro.quicklinks;bundle-version="1
+ .2.300";resolution:=optional,org.eclipse.ui.console;bundle-version="3
+ .14.0",org.eclipse.e4.ui.css.core;bundle-version="0.14.300",org.eclip
+ se.e4.ui.css.swt;bundle-version="0.15.300",org.eclipse.e4.ui.services
+ ;bundle-version="1.6.300",org.eclipse.egit.core;bundle-version="6.9.0
+ ";resolution:=optional,org.eclipse.egit.ui;bundle-version="6.9.0";res
+ olution:=optional,org.eclipse.jgit;bundle-version="6.9.0";resolution:
+ =optional
+Bundle-ManifestVersion: 2
+Bundle-ActivationPolicy: lazy
+Bundle-Vendor: GitHub Copilot
+Import-Package: org.osgi.framework;version="[1.10.0,2.0.0)"
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=17))"
+Export-Package: com.microsoft.copilot.eclipse.ui,com.microsoft.copilot
+ .eclipse.ui.chat,com.microsoft.copilot.eclipse.ui.chat.services,com.m
+ icrosoft.copilot.eclipse.ui.chat.tools,com.microsoft.copilot.eclipse.
+ ui.completion,com.microsoft.copilot.eclipse.ui.completion.codemining,
+ com.microsoft.copilot.eclipse.ui.dialogs,com.microsoft.copilot.eclips
+ e.ui.handlers,com.microsoft.copilot.eclipse.ui.i18n,com.microsoft.cop
+ ilot.eclipse.ui.preferences,com.microsoft.copilot.eclipse.ui.utils
+Bundle-Name: com.microsoft.copilot.eclipse.ui
+Bundle-Version: 0.11.0.202508291001
+Bundle-Localization: plugin
+Bundle-Activator: com.microsoft.copilot.eclipse.ui.CopilotUi
+Build-Jdk-Spec: 17
+Created-By: Maven Archiver 3.6.3
+
+Name: plugin.xml
+SHA-256-Digest: UWz28idGgaIhERnVlijMEidKzGYaYUmos9RRYj1tIf8=
+
+Name: icons/spinner/4.png
+SHA-256-Digest: a7aRgqsholnaA0E+X285uqffY3gcIB6vaEu3zJnV+XU=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/ChatBaseService.c
+ lass
+SHA-256-Digest: 0YlAzJHm/yFf5AQ4gKEmvmnhvgKnfe3ITCuA0UMDzFc=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/ConfigureCopilotSettin
+ gsHandler.class
+SHA-256-Digest: 0WGOkaCioaxpy73m3726djyFr6v6xLl7N3h0qpRaT+o=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/viewers/BeforeLoginWelcome
+ Viewer$1.class
+SHA-256-Digest: WMl2yko1iW241Sob9a5B/Us1RrYM3zsL0kZz82QmXwI=
+
+Name: com/microsoft/copilot/eclipse/ui/dialogs/SignInDialog$1.class
+SHA-256-Digest: 2sYLyPDDK/XUT94g0v9sC9078Up5xnsznH8PcuttJ8s=
+
+Name: intro/whatsnew/0.10.0/top_bar_1.png
+SHA-256-Digest: RgSBY/xmdev+5HADA/6mLvwcm9Iv0MbGqJcf7ZFGLCM=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/OpenQuickStartHandler$
+ QuickStartDialog$1.class
+SHA-256-Digest: 9ZJqr+bclFRTq+0CWi3ZrW0enWBu+diQCOQCG4jHDFs=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/SourceViewerComposite$4.cl
+ ass
+SHA-256-Digest: f+HsRRzrjhI/SehjF88kkH2KVCAlwQzU+IKVou0CQH0=
+
+Name: icons/chat/eye_closed@2x.png
+SHA-256-Digest: Hukj67/euO5QOcw2M3tCZPx5bH3iZBFknHqNIDXEz+A=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$8.class
+SHA-256-Digest: F1DMFME122clvGWFelLOFaV/MB3TCZs3T3XlPBHI8y8=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/CopilotTurnWidget.class
+SHA-256-Digest: msjSgPKS5k0PE3vBYHI03URPrFq7bPKW+KjxTLoHo9s=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/OpenEditKeyboardShortc
+ utsHandler.class
+SHA-256-Digest: ufjFx8/c4rIOe67CgjEpDwkI1Men+agpnHmosw3+Hkw=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileC
+ hangeSummaryTitleBar.class
+SHA-256-Digest: 6KHN5auT8Nf7132IxlqD2dOA86LR+iiXPnOLuk4LQEo=
+
+Name: com/microsoft/copilot/eclipse/ui/dialogs/SignInConfirmDialog$Sig
+ nInConfirmationTask.class
+SHA-256-Digest: MTAGC2zZfX0ocbG7RTtuxCcqNn9BygZle3m/Vhhoa0k=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/DragReferenceManager$1.cla
+ ss
+SHA-256-Digest: IlT7489tcf51eFLfxqWSa1jQscjnne8lFq0Cf7F+tvk=
+
+Name: com/microsoft/copilot/eclipse/ui/utils/SwtUtils.class
+SHA-256-Digest: +ZagPy9074m2dprluU9herk4z3ib9PYUUtgxqsYhSaw=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/McpPreferencePage.c
+ lass
+SHA-256-Digest: Oc7Z+WxHw8d5AQzGtvF8IdXoa9UA63ePNOtagx1AlDk=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/GetErrorsTool.class
+SHA-256-Digest: uY4qPUWBbgii2PnhX7FVShmXAbAosZRFkXau6XoTDTA=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/SendMessageListener.class
+SHA-256-Digest: KFUG9KORU+wmDr0aMrpnACQnndZo+tNFbqNU1B+L0MM=
+
+Name: com/microsoft/copilot/eclipse/ui/quickstart/FeaturePage$1.class
+SHA-256-Digest: nkcf5yAJpk4WJt75Y4JMKS/qOsf4lGJ70A5/HjB3FQE=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/DisabledDoNothingHandl
+ er.class
+SHA-256-Digest: AltUp/Ltu1MJfdKXCOAdVwwtzW/Zyf9zAG4skhVIGzM=
+
+Name: icons/chat/chatview_icon_code.png
+SHA-256-Digest: L8uUGiPV0nFblfVR6WtAOvvuhCznninybLFB0jja0x0=
+
+Name: icons/chat/attach_context@2x.png
+SHA-256-Digest: 6fnKEesUGWxgsZzFsT7Au+UNE4dtFMoPSbZHDit9JWk=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/viewers/BeforeLoginWelcome
+ Viewer.class
+SHA-256-Digest: xnyPnRqvqz/K1PfMySkT7YTQLs4vKdPufWcwHvnE2aQ=
+
+Name: icons/quota/usage_yellow.png
+SHA-256-Digest: aqR/WzZG96QXdSzDfnWfPHHQOez8oi+nBbhL9rV+gug=
+
+Name: icons/signin.png
+SHA-256-Digest: Mr+FkBcFOIbeXq6qd0UJ/psnbqR97Y0vUOK5xUbxZxE=
+
+Name: icons/cancel_status.png
+SHA-256-Digest: K+aDoW6FTtqV3loTMpPt37TO799+AMZoWzMxu6WFYDE=
+
+Name: icons/quota/usage_red@2x.png
+SHA-256-Digest: BACg+sse7IfI958ZrM35dFUe8Kt3Qk09Zbsn2eqDrbo=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/OpenQuickStartHandler.
+ class
+SHA-256-Digest: Z1XFuirSfG2yiMQM4DPfe8nx1THAPAFw5BPSwcgeMDM=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$2.class
+SHA-256-Digest: YGP4k0B6d4PhjpCxOUUJwtMJZgDi3tb/d1wQid6yiek=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/UserTurnWidget$1.class
+SHA-256-Digest: sPA8I1zeKTlDG+7m4S/zXOY3vgQ1S9gQOfrHREBBHms=
+
+Name: icons/chat/keep.png
+SHA-256-Digest: dshF2D3sOMXUtLLk/ZdwxQbyac2I24OnrBHyfOmpv4s=
+
+Name: icons/close.png
+SHA-256-Digest: +2ZTHUL9oxA/TRoLEUkxJK7ICtoN6mkLjMerY/+yOoc=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/ChatCompletionSer
+ vice.class
+SHA-256-Digest: wjrRppJhJjLc7GpigDAs27LqNILHcJiHo0x/hvCgQw0=
+
+Name: icons/close@2x.png
+SHA-256-Digest: sn+whXnRX9XJ+oai8kTppeWUjxPVuQR+RRcx+tg3pSY=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/McpPreferencePage$4
+ .class
+SHA-256-Digest: 6f1BXBRX1JLMkM7olygqpO9CbzhNtDobDCr8QfXhG14=
+
+Name: com/microsoft/copilot/eclipse/ui/perspectives/CopilotPerspective
+ Factory.class
+SHA-256-Digest: e09ol67BNQZaGT7ZVYcz2UGHjW29dbhKLEtsxF/wJkM=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/FileToolService$File
+ ChangeAction.class
+SHA-256-Digest: IYb/nndnNWCWVIuxwFBN02Ze3iPJPgHlzJTD6Z7ToDM=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/EolGhostText.class
+SHA-256-Digest: uPO/oyZg+U4BT8GLm6Ez6WQuTyo0nVPE4CTJpUpHcB0=
+
+Name: icons/spinner/8.png
+SHA-256-Digest: 3UHAbQb9o0KakBfxwdxLMxnQJ39wIXJNE+MgU4/bb3s=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/McpRuntimeLogger.
+ class
+SHA-256-Digest: +gap9CfjvmqFfUcCTS5P4Z37D+oKFxuP1sWVyjJ9CrE=
+
+Name: icons/chat/chat_message_copilot_avatar@2x.png
+SHA-256-Digest: vFblycFCrlr4S3pbA32/YyRBVheq0qLOQApPIcnoyjI=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/ReferencedFileSer
+ vice.class
+SHA-256-Digest: 53VZZNDGsE+Uq+xYt7mgwPgE5WrKGD6tZIEfMTj6KuY=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ActionBar$3.class
+SHA-256-Digest: FVLxZ4xgzSq4fS1L40uADwoEejDNwPKB5bMgVVIGTAo=
+
+Name: icons/github_copilot@2x.png
+SHA-256-Digest: OGSdo6QjIJpyIVfChDuOT3GsBQD6Px+ek7nTizon8DI=
+
+Name: icons/github_copilot_not_signed_in@2x.png
+SHA-256-Digest: /QT+2Pn4aLWXGxXm6gQ3BqucuiKL6sstRctUOi6IVCI=
+
+Name: intro/whatsnew/0.9.0/project_context_2.png
+SHA-256-Digest: UqgMoWs1vNWVebd/9XVn1alqWqinkAtH7L2xdGVaWnI=
+
+Name: intro/whatsnew/0.10.0/vision_demo_1.gif
+SHA-256-Digest: 5NMT6K857SpNu4IW1yfctKqrz2E/FXlOedjfJ1qBCYQ=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/EditFileTool.class
+SHA-256-Digest: sB60ZqfuaCAe82pjEznp4o3uFZ297w/uREgHj7Q1YGc=
+
+Name: com/microsoft/copilot/eclipse/ui/quickstart/FeaturePage$2.class
+SHA-256-Digest: ApdjmACPTfiC/BpbwWGpsTXoOqq2YDus/RF5Ufrga2E=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatAssistProcessor$ChatCo
+ mpletionProposal.class
+SHA-256-Digest: czI93+2KrwxyL/ZNLeDCoU7ItVdq74JkbkDctDFqqJA=
+
+Name: icons/chat/chatview_icon_loading@2x.png
+SHA-256-Digest: QuKv4upe8NlftdhraEgHdLNdoKF3DXwA6CiIcEF5IVc=
+
+Name: icons/complete_status.png
+SHA-256-Digest: v1cL7cZndNwtfxhUGE0IWnyI4fw+I7A9Efjs19S5zss=
+
+Name: icons/quota/upgrade.png
+SHA-256-Digest: BcUQAMSnrEvJSiN37X9GqQMnrHqKAuhJXvC3JCrpGI8=
+
+Name: com/microsoft/copilot/eclipse/ui/swt/WrapLabel$1.class
+SHA-256-Digest: Mlccipt/UO+BSUdznvsGUd5yS+9SMNoZxqilxchrIo0=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/SourceViewerComposite.clas
+ s
+SHA-256-Digest: 4u8ExyLsydVXd+JlXr4jyGjP03JevHud4gzoFII3SqQ=
+
+Name: intro/quickstart/close_light.png
+SHA-256-Digest: O4OSqExiZNeqCd2+OfsD2Dw2XsBI1CO+Op/2pMCpzeA=
+
+Name: icons/chat/chatview_icon_welcome.png
+SHA-256-Digest: vM88dZ02g69+Gyreo8VDmkirp2QRVFbb+FhmSziS7jc=
+
+Name: icons/github_copilot_not_authorized@2x.png
+SHA-256-Digest: lZC/tSgkj3joF+2F3xgIRvGOwrshqPvQWo7cIqwv3wY=
+
+Name: icons/chat/chatview_icon_not_authorized.png
+SHA-256-Digest: e6EE3ibAk5bg+SXopYGveayRNN9kT4/oXXqbYcGaJl8=
+
+Name: icons/chat/cancel.png
+SHA-256-Digest: AHeJbkHcXWG60vGQ4M31olPccOzzCdxBOMNKDq2IgPE=
+
+Name: intro/whatsnew/0.9.0/perspective_1.png
+SHA-256-Digest: +5CFPi7XeJq4j9RcfJs/aQGfw60jmk6G1zAS3mKI9pY=
+
+Name: intro/whatsnew/whatsNewExtensionContent.xml
+SHA-256-Digest: aTKk9seGksAHY0L9x//28Pe16jhzT6X3uqeqeY9LEUE=
+
+Name: css/whatisnew.css
+SHA-256-Digest: t8NNUa8PDAzWl1yhw6HBI4R57pUMt5ho+uldPUD7Jb4=
+
+Name: icons/spinner/5@2x.png
+SHA-256-Digest: 7wUokxiz8P/iSkJrD6XJqSOTIIzfkN38xqjYLLBVaNk=
+
+Name: icons/spinner/1@2x.png
+SHA-256-Digest: ZkTC+8+WCd0Idkj6/Hg69ltzP6hnkh5+IgjxF/TrWSE=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/AvatarService$1.c
+ lass
+SHA-256-Digest: K6OiR8jptyfiDxFhrP3XYXxyUeWI2a9Q12G2TARPTdA=
+
+Name: intro/quickstart/quick_start_ask.png
+SHA-256-Digest: /QWD7riIvu3IM1qQJeC6sxiTa4MSOU/l/CoQPyMzFB0=
+
+Name: css/light.css
+SHA-256-Digest: a09iT8clhixe0+uriITvOxZHnsVY8pbOmhaUqawQ3Ms=
+
+Name: icons/chat/new_chat.png
+SHA-256-Digest: M9V65VzK4ZqhRIHHlQT+tuuDGruTPqpDZg5l8lO2uQo=
+
+Name: icons/copilot_perspective.png
+SHA-256-Digest: IoP4TmkYECVuWt8JDo3UDp+9JeYieP8m1v6E4JPNLOo=
+
+Name: com/microsoft/copilot/eclipse/ui/utils/ResourceUtils$SelectionSt
+ ats.class
+SHA-256-Digest: ajq0rDjjMnjoSuSAyPj5kgeRB4T0FpihDd397glwja0=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ActionBar$2.class
+SHA-256-Digest: MQJxPhGDFRG7BuklA4Pl27NrDxYqdxfRVgHLhvs6oAM=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/FileToolBase$Editabl
+ eStringCompareInput.class
+SHA-256-Digest: 9HlmVYsxDVx+oDPWuxMhRGGfNZxNUaDKG8ml1c6lxO4=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/ShowStatusBarMenuHandl
+ er$MenuActionFactory.class
+SHA-256-Digest: PkDrGJg3xcze//cPv+pQwy9Hbvco2l6ADBctTUByDkg=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/ShowStatusBarMenuHandl
+ er$SpinnerJob.class
+SHA-256-Digest: VJWC4jYz8nhqEHhy9bJGyRryD7p7r6e1KmIZhCgNbUs=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$7.class
+SHA-256-Digest: vBLiUoLvfP46eKY7fyittNDBsu9IKUvW0Xu7uh4tcEQ=
+
+Name: icons/chat/tools_disabled@2x.png
+SHA-256-Digest: GGkDJ3pwgXRRSjNjERsZ80cLLdE/suGj/feq+jlOqR4=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/DiscardSuggestionHandl
+ er.class
+SHA-256-Digest: fu4zX1IVr/ywNoH1DJbNU03+PzUavV4MKEVf7MaflBo=
+
+Name: icons/chat/chatview_icon_chat.png
+SHA-256-Digest: d37ZBCsYSFjMdfAvV6gDKA14vL4bIyZF5cmMcYEEHuo=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/CopilotPreferencesP
+ age$ProxyConfigLinkListener.class
+SHA-256-Digest: g2JSYzkxkQRsR7YSXyhYotxzuxXFyEO9Kwwi+bkjV/8=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AddContextButton.class
+SHA-256-Digest: cSxS5pennXwGZpASIpNzSd7Tvp7lgt3J5mhwOKIxNFE=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileAnnotationHyperlinkDet
+ ector$FileHyperlink.class
+SHA-256-Digest: 8t0hO34rdIXiPr/o+w1bfCuMsqzW4RYMLmgq+nx1Q2g=
+
+Name: META-INF/maven/com.microsoft.copilot.eclipse/com.microsoft.copil
+ ot.eclipse.ui/pom.xml
+SHA-256-Digest: HVXRGYH/bLM8gzPjsrKGRFzTAaPjCPNHXw25TnW9gQQ=
+
+Name: intro/whatsnew/0.10.0/image_not_support_1.png
+SHA-256-Digest: 3SGBNjnaaJNEhMaeXAGZKiGg8U2GHjyvNJHOxs5K6UE=
+
+Name: icons/chat/cancel@2x.png
+SHA-256-Digest: FdXjKfT3Zjc83Hpyu5e0VtLkV9CHScY+sDEAjHLu+3g=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/FileToolBase.class
+SHA-256-Digest: doBcVVpo3XICKvlr7Ixkfh2m5ws0iZDBsS6XFnC/JmA=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/GenerateCommitMessageH
+ andler$CommitMessagesResult.class
+SHA-256-Digest: 4UF7Oc9SEVmJHsibRowulFeU4c6CDL6O2khWXLZRito=
+
+Name: intro/quickstart/quick_start_agent.png
+SHA-256-Digest: A6yf+xlShx7kffMA5YrvviozWLy9ZrUPDi7LAOKtDj8=
+
+Name: icons/chat/chatview_icon_welcome@2x.png
+SHA-256-Digest: B8PGLuMLXe/EQinaPcq+yVgk+uvl98JjR85g1WbihzM=
+
+Name: com/microsoft/copilot/eclipse/ui/CopilotUi.class
+SHA-256-Digest: dFWrVU9EeDCJvOb2LPcn25qgQHIkijntUDSmt01vTVY=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/LanguageServerSetti
+ ngManager$1.class
+SHA-256-Digest: N7CaNcq1kXitWChphwoa+I+I40STT5icQ8drtU7MSpU=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatView$1.class
+SHA-256-Digest: 4Q1zJMF4SMlTuk30kXE2aZvrVanVxVDqlumXW4Yp+Qg=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/SignOutHandler.class
+SHA-256-Digest: lUlIzmoH26fRS+jfE18qNPrgSCSX/3z0iW50RMUdXSQ=
+
+Name: icons/quota/usage_blue@2x.png
+SHA-256-Digest: D4VWJkTrfKAp1SSWaE+eUayiaZVTQVKSXe415P8G4VI=
+
+Name: intro/whatsnew/0.10.0/custom_instructions_1.png
+SHA-256-Digest: jjn8feir3gE+U/A64Q7snO9kMIvdawC9SgizdDIQZI8=
+
+Name: com/microsoft/copilot/eclipse/ui/CopilotStatusManager.class
+SHA-256-Digest: L8kC/1D0JZKEo+/f6fUn8kAaN0CQJ8+FVLpzrNKbAgg=
+
+Name: intro/quickstart/close_hover_dark.png
+SHA-256-Digest: 8Wp522YR/BRWo3KVxxARdaIYYuon222zG0xz/mO9uzk=
+
+Name: icons/feedback_forum@2x.png
+SHA-256-Digest: ayRQVMpg9VcCrie8YpAx4ug7MOlIGYV2pFrtrpj9NxM=
+
+Name: icons/spinner/5.png
+SHA-256-Digest: I9Sf6kRXy94pcC9wkIDu+Y5UGZFGiy+XpE8vm+18jsk=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/GenerateCommitMessageH
+ andler$1.class
+SHA-256-Digest: fDmPRDDsx4Ss5FDqEhgLZb8mypYoTDplko59xLP3i9c=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/OpenPreferencesHandler
+ .class
+SHA-256-Digest: 1EFwpVn2FLHf8jDmT5YfrKsWw2ZvCXJmYsLUgVM3rTE=
+
+Name: intro/whatsnew/0.9.0/getting_started_1.png
+SHA-256-Digest: JrYQpVjWXi3y5Y+d/1znbIinPUpvoBllcAYOFXMkqsk=
+
+Name: intro/quickstart/close_light@2x.png
+SHA-256-Digest: FJcarfw5hV5kKbFZnSB9i06kGXdpSPIUCQAgrfkN+sk=
+
+Name: intro/quickstart/quick_start_agent@2x.png
+SHA-256-Digest: lF6v+oxjuN7Mg7JZG29pQviN3BNrXri8NvKfnr703HU=
+
+Name: icons/feedback_forum.png
+SHA-256-Digest: tUI7eU0H/1J5z9qIx3dvJl4bR7DuL1YURdVwdUqXGFQ=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow.class
+SHA-256-Digest: gERZz3JFAeqkaVT4PjJShFRALfNynTFByGx8pfO87QY=
+
+Name: icons/github_copilot_not_authorized.png
+SHA-256-Digest: N/I9au3xx563yhtlaRj2urSZzERJ9LMpU5X/CaGb9SA=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/AcceptFullSuggestionHa
+ ndler.class
+SHA-256-Digest: t65vE2F+YZ2ehtAbarLin3a5hJRZ2AR5Hebnlgdl9wQ=
+
+Name: css/whatisnew.properties
+SHA-256-Digest: 6r8w67LMmGJ7XP0LJzbdzuxtTwWcHVdVVPik8ZFfNi8=
+
+Name: intro/quickstart/close_hover_dark@2x.png
+SHA-256-Digest: 7pvWHiHIAfLM1k9T7+Id3cKgK14I+P98aQSBFcp7wM8=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/EditorsManager.class
+SHA-256-Digest: VIaWl35MV3R4bZklopS6kl0DowjwJlm52KHAB+7kEuI=
+
+Name: icons/chat/keep@2x.png
+SHA-256-Digest: W2MnbWBI1WJZnQEkSKKRu+Jgn0h7Z+5yYhBH2Ui8OtQ=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/FileToolService.clas
+ s
+SHA-256-Digest: q/SKh4XLaAPK9tfUKPehSYnIzO3EpJL0KxKKE5DyGhY=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/viewers/AfterLoginWelcomeV
+ iewer.class
+SHA-256-Digest: SGj2TLILeWTcBnfcztWu7JPadf2mf3YSlqgEK3Vwhwg=
+
+Name: intro/quickstart/close_dark@2x.png
+SHA-256-Digest: +J+LIpZsAQRu9/V0pMkH8YtFpI7GfQ22hVSQZw0U7kI=
+
+Name: icons/quota/usage_yellow@2x.png
+SHA-256-Digest: e1ct8ilmVQcSJ542ufzgsiLknjKo8cNMqDbwoQnFJ/Q=
+
+Name: icons/cancel_status@2x.png
+SHA-256-Digest: gCt91CNXjnxE17RHVTDBh5blaEJbllsd464OQT2bAKM=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$9.class
+SHA-256-Digest: obqh0i8HTjQI+yz94J/kx4u7PewNQP6ZOJU16axHyw0=
+
+Name: com/microsoft/copilot/eclipse/ui/quickstart/FeaturePage$5.class
+SHA-256-Digest: wW5Tr+QDcCiC6sMDkff9VsJSL0VbC568iv36/6D2ZRA=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/BaseCompletionManage
+ r$1.class
+SHA-256-Digest: On9T8D+R0gEpIzTmYgb09/wfduPmWakFi7pvH7UpAc4=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/codemining/BlockGhos
+ tText.class
+SHA-256-Digest: a9kCvUOX4EW31VxX4Pz3O7mK/2EZLwI6zFtvTksinEU=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/viewers/LoadingViewer.clas
+ s
+SHA-256-Digest: q0g3srfCyUJJI46O18UOsARtS+8xz+winlQrnEaj4rQ=
+
+Name: icons/edit_keyboard_shortcuts.png
+SHA-256-Digest: /euAmheRmJvB/GBgy76ppPgY7N/jbys9ZjrLVVQRa7E=
+
+Name: icons/chat/send@2x.png
+SHA-256-Digest: QetRRRrS/aUe9qu2P0dLYc6hFY4S/jUHGs+8GOsf5A8=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AttachFileSelectionDialog$
+ AttachFileItemsFilter.class
+SHA-256-Digest: UjZNEu1oZkfzATfPbAEBlrKXoY6KPwZsprQuuXfWqlo=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/CompletionManager.cl
+ ass
+SHA-256-Digest: 6FJlEEtZBrBHs49vmptOGAE6wG7aJZ2zHRFdwd4s1P0=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/GhostTextType.class
+SHA-256-Digest: Rsu++CtHxAEH1qgW10YtH1K+yTARYxewjomGrAveX9k=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ActionBar$5.class
+SHA-256-Digest: 1cMM8KCTLoUQcqSUPqSq6gbVD/E4I6lgOoq88HM9ot4=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/RunInTerminalToolAda
+ pter.class
+SHA-256-Digest: 2+8T61iug0yTiaonwYdFb+xMN+dE6yc9QADLHbr/jcc=
+
+Name: icons/chat/eye_closed.png
+SHA-256-Digest: /0ojgiLMiLDmNZmMKkTLYCE+GtjX88HltGnnMGOjX70=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatView.class
+SHA-256-Digest: Em1COCAPw3BtbX3/gzYiI6PdFpfrrzdVjOJNJNTVP8o=
+
+Name: com/microsoft/copilot/eclipse/ui/CopilotUi$2.class
+SHA-256-Digest: WDAI+NZdjI9wXM26CZxsNugtcxImcVJSvK7lDIK0tWQ=
+
+Name: icons/github_copilot_not_signed_in.png
+SHA-256-Digest: sAjKn5MoUGX6DohjJ+z1IEi7IsGCVTSwoh6vjaAgqNw=
+
+Name: icons/spinner/4@2x.png
+SHA-256-Digest: 8bPU0tI1RCglejpm9HlblQpmj97W3twSjQH1QvxTzhA=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/AddToReferencesHandler
+ .class
+SHA-256-Digest: KW6EbtCMHlPDwiZYyN2tYTqKPz7N6JCfo/olZbl7Wpc=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/McpConfigService.
+ class
+SHA-256-Digest: o0e4BeI09wVE6E1gICUFPlB8FfDbkkVPSd1HWoh2hhw=
+
+Name: icons/quota/usage_red.png
+SHA-256-Digest: pvZhW9OIsCHvkuroQTut3U3QUa5QmPFMKykqZgnSgkY=
+
+Name: icons/message_warning.png
+SHA-256-Digest: grsf0lvYhi6yn/qKWoPdEQFZFIv7M4+ureKe5d91ayU=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/SourceViewerComposite$2.cl
+ ass
+SHA-256-Digest: TDSpiuGOaRVAEw6Lx6U1OIFOV+z5MqJGPpoIuwDEcbw=
+
+Name: icons/spinner/7@2x.png
+SHA-256-Digest: P2vzrf/UtIbtGhVPi3hIB5RRn1xAgWAEB69Gi7j9PLc=
+
+Name: icons/chat/tools.png
+SHA-256-Digest: URsCTX3nkclmG/w1l+Y6n2Uk8YAFHkiYwGeLLL+ovh4=
+
+Name: intro/whatsnew/0.10.0/attach_folder_1.png
+SHA-256-Digest: Euq2T81xVu9GCNyW+q5IYvNrkMgNP/FvblfpPXoelqQ=
+
+Name: icons/spinner/1.png
+SHA-256-Digest: 872Y6/oAS6dxPHcstfRo2XbPqGM/tzf3zHGKO0GXNrc=
+
+Name: com/microsoft/copilot/eclipse/ui/StartUp.class
+SHA-256-Digest: dpcE6rJLTnHjFQ0j1ySkHCF47qnxTuhk2l789Il+FOs=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/CurrentReferencedFile.clas
+ s
+SHA-256-Digest: 4OiiliMVNAX0k8dLZaXuai9YYvU7+iYCcigGt6qeTTI=
+
+Name: terminal-bundles/com.microsoft.copilot.eclipse.ui.terminal.tm.ja
+ r
+SHA-256-Digest: yZ6Q8KMHxqe4C5hmDYqo9yzhuStILi99hCqETt6fqZk=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/codemining/LineEndGh
+ ostText.class
+SHA-256-Digest: gXy54ZH1GKdI0HdtLanqdqNINnY7syPWAbIZ5PQj1BA=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ActionBar$4.class
+SHA-256-Digest: gt1xky9irkKDLdqFHJ9nxUeiJhqvZjWdvLW+R9xOJ3I=
+
+Name: com/microsoft/copilot/eclipse/ui/i18n/messages.properties
+SHA-256-Digest: 8/JLBEGJy4gwmCsZlPzhnCPO7gOebTh0sxm9hNF79zA=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AgentStatusLabel$Status.cl
+ ass
+SHA-256-Digest: 1ggfptB6FMpALqWaLhAT6Xv5C+JOTzxGuJJZwmJ2AJQ=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/BaseTurnWidget.class
+SHA-256-Digest: EniFltUN2dokmmzmqf7kSMFpbDhLTz3IRr+mug8XIL0=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/ReferencedFileSer
+ vice$1.class
+SHA-256-Digest: FSJMmpIZF8riJJTe9+m43CUbW4rZWH3tIY3wLak+SR4=
+
+Name: icons/github_copilot.png
+SHA-256-Digest: BuXGXmd8Uda/8t8m4nI1VbvemZ5xOMuwW/aP0SrBEQs=
+
+Name: icons/blank.png
+SHA-256-Digest: qQGvrnvbZmePCKObMvikbamGTIpk+rwOd6fxK5PfEro=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AttachFileSelectionDialog.
+ class
+SHA-256-Digest: 1ViTIXahOPCHkc2Mu62XiyuPAM1ooSgOdGELFLRSDs8=
+
+Name: icons/complete_status@2x.png
+SHA-256-Digest: oWDUY0ieXmXog8X5VVl5INYVCYTWAJ+EFEZo8Rw68uE=
+
+Name: META-INF/maven/com.microsoft.copilot.eclipse/com.microsoft.copil
+ ot.eclipse.ui/pom.properties
+SHA-256-Digest: Q923hTfNYf0Fw7VRQINukVcKEq+bnjFn5Sj56RK2SvM=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/AutoShowCompletionsHan
+ dler.class
+SHA-256-Digest: Pma789DqtNv14lViq9x5apsiXeMAkQWawG+DOISt50I=
+
+Name: intro/quickstart/close_dark.png
+SHA-256-Digest: rU9BVSIr6RmU5gmRmA4+s6lATDPruTrXwdMgH1yOB6w=
+
+Name: intro/whatsnew/0.9.0/project_context_1.png
+SHA-256-Digest: E3bolLmfeaNeOSD46xAHzzpnNl64q3c7nr1uDo8INBk=
+
+Name: intro/whatsnew/0.11.0/dark_1.jpg
+SHA-256-Digest: 1TwOpOhMFA1RtU/kc+cB8B6dWNj6FZ3a1Yd2sWIudcs=
+
+Name: icons/chat/attach_context.png
+SHA-256-Digest: cgQf5OUK0noyzAmJl9KXvkaDp6IYMbtea3o38D5ZiG0=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/CustomInstructionPr
+ eferencePage.class
+SHA-256-Digest: RGZHe7auqTh9Hwf5bUvgAKhs41b9CY23CRltU9KMj9E=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/SourceViewerComposite$3.cl
+ ass
+SHA-256-Digest: jQY4/PpZM+PYvQRYPhQyAqw/2jcGgqiOvmVJQoqyxmk=
+
+Name: com/microsoft/copilot/eclipse/ui/CopilotUi$1.class
+SHA-256-Digest: jWUy2KBmS/iTTDqO/v2jdwymrZMRV2ZWNnaL/eljuHU=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/ShowStatusBarMenuHandl
+ er.class
+SHA-256-Digest: I4QMDdM9BTOunbcww3b4uvaH0AUe0nffpmRfhgJqsis=
+
+Name: intro/quickstart/quick_start_completion.png
+SHA-256-Digest: lfHPvpwQUYLHB9PLQpUX7ApfQSNM4Gsvm8u57R2Dceo=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatInputTextViewer$2.clas
+ s
+SHA-256-Digest: qJ+YT/TC731xKuwVadUO7fZTWcjvdrsIc9zE8ZgmoTg=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatContentViewer.class
+SHA-256-Digest: IJsqXSvnHv9/t3udiBXCMGG92R1Q87LrRovQQe4aB3Y=
+
+Name: intro/quickstart/quick_start_ask@2x.png
+SHA-256-Digest: Y0YMkLD1cjzrHFNw5FIe6xoIcMN8R5vzm67DFOn88jc=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/McpPreferencePage$1
+ .class
+SHA-256-Digest: u/oSS5mojsH6M+NlKaqnojkJYq+XERa/S3sKrZtcoJg=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/GenerateCommitMessageH
+ andler.class
+SHA-256-Digest: P/LDz65UrYGEPXcV2VE2Dj6r89ShFftUE+nREMbvoc4=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/SourceViewerComposite$1.cl
+ ass
+SHA-256-Digest: t1MdTkv5LYj4zc03SxJ/Xkl8n/Q6ToLde/zxwfiZc4M=
+
+Name: com/microsoft/copilot/eclipse/ui/quickstart/FeaturePage$4.class
+SHA-256-Digest: VELr7GdQgm2idmBvFZ3gRaSNvMT5PKndTgznRAqGfGk=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/CopilotPreferencesP
+ age.class
+SHA-256-Digest: 1OCBNR3K/PTkbdDceyB7dfaAh2w4fyKgtnsa25eh9Xk=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/SignInHandler$SignInJo
+ b.class
+SHA-256-Digest: QNgYKZ67YhVxsYleqDf2oWtSDKyM1ODuWLvgCnlJO3w=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/BaseTool.class
+SHA-256-Digest: 5t/ImtUIRwgmaBTdvJXrAIItg4A/khUkFu6DHCa55A8=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/CompletionManagerFac
+ tory.class
+SHA-256-Digest: K9kgRGz7nbN1eydyLQUCWcuJMNkxRn53Nfe1GpX7fDU=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/CopilotUpgradePlanHand
+ ler.class
+SHA-256-Digest: hDIgsQOrc4QSvfFJq6gyCU5+cB52xLKdezVXGxQhueE=
+
+Name: icons/edit_keyboard_shortcuts@2x.png
+SHA-256-Digest: LSy+WEMpcQAzgtBs6xHnkUI0VLD0zvOV2pe0FuvVTRk=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/ChatServiceManage
+ r.class
+SHA-256-Digest: Oq3kV0VuSkcsi3m7EQKXq8cMLuzR35tY9fg8n40TtLk=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatInputTextViewer$1.clas
+ s
+SHA-256-Digest: Hil5d/M4A+d5VGMlUOdI8e/rxFcc56MqqFUekXOQeBc=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatMarkupViewer.class
+SHA-256-Digest: sMJmitjvFaaXxEDaxLQFwzscElUvmF6qy6KH+AIbjMM=
+
+Name: icons/chat/eye@2x.png
+SHA-256-Digest: 6BTUSso8jQyzTBtt623c4VWrjy6aUe7MWGfKXOA/rrY=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/viewers/BaseViewer.class
+SHA-256-Digest: Rpel4nakLaeUz4O2OEnWUajvXp/0Hw+2ZZ0WxYo1fPE=
+
+Name: com/microsoft/copilot/eclipse/ui/utils/UiUtils$1.class
+SHA-256-Digest: B8lySAcm2yKmFmtwCixsZagV+lxWB48Pbngmnnpl1Ps=
+
+Name: com/microsoft/copilot/eclipse/ui/i18n/Messages.class
+SHA-256-Digest: DL5kEEEdNyii1RzEkP8ciiiid1d2raUqGpFNEXRQDGk=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/AcceptNextWordHandler.
+ class
+SHA-256-Digest: fhaJHgv4Gc3GfJTchDIQ4v/D2TMUxx5n3tGo11Wta/Y=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/viewers/NoSubscriptionView
+ er$1.class
+SHA-256-Digest: cuZ/dOsok7U57qXQHYt3zhg4ruipHuzDXLnukduhooc=
+
+Name: icons/spinner/6.png
+SHA-256-Digest: eceyfYBu6XbzuhpbiHIIrnrghW4awO8xqSltz3tZru4=
+
+Name: icons/blank@2x.png
+SHA-256-Digest: ugT1Md8MehISR1DVIa3XfFWxamQy1lPFVZwWaA29n1A=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$5.class
+SHA-256-Digest: Tx2++JhhlYib5dmw+bCktAqIM07OK+z6yPPfZzHmgkU=
+
+Name: intro/whatsnew/0.9.0/mcp_console_1.png
+SHA-256-Digest: yXxReyzX0BXi3lVXgquRJaLSM0PWey2a6MZPGs7Bsyw=
+
+Name: icons/quota/usage_blue.png
+SHA-256-Digest: 8glaGopzJQUylBrH8Wm2+OAkK++hrjLnwd+wpAy+whE=
+
+Name: icons/message_error.png
+SHA-256-Digest: Yxdk9QGGDGUFYRMCTGg++LyG+fS/GnR5PVHGN7X2KIc=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/viewers/NoSubscriptionView
+ er.class
+SHA-256-Digest: Iy7i+AB2qXBP1eDeGALdIh3/3Zu4v8usE7oq+mEsSTc=
+
+Name: icons/signout@2x.png
+SHA-256-Digest: qjhVd3jnfHiJShozXzPAay0bgWKFjzSQnS7kzNGovUQ=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/QuotaTextCalculator.cl
+ ass
+SHA-256-Digest: q7PWxWaCHIKdTWtoIH7J9t+uWvlx6JRzkOl+tDuR9Rg=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileC
+ hangeSummaryTitleBar$1.class
+SHA-256-Digest: daeAyVbdG3jvxyX1mNnAEms9S6OCwevwHBs1j/v2GaY=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/WrappableIconLink.c
+ lass
+SHA-256-Digest: pgguSjdRTcqRcIA64ebwpiQaI2h+s3Xaqv0dnARxE7A=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/ShowStatusBarMenuHandl
+ er$MenuActionFactory$1.class
+SHA-256-Digest: R/Ybt+FyfSh5vkdEHadPqaMa9mCXK8QrEhd2pa0jhiM=
+
+Name: intro/whatsnew/0.11.0/context_menu.mp4
+SHA-256-Digest: hD2Q2U2B1lsQ5q+f4/r1qPW+QhpGJaT9J3032XZ8bDA=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/TopBanner.class
+SHA-256-Digest: VOxbYmFOHVMKJ8qsg9SpyjYDgi9Lz8nv5M1FubdAW0Y=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/SignInHandler.class
+SHA-256-Digest: eQu3MVZJhnPzo6MtLtz6SLO/sT5KmlDZhQ20EbPwHqU=
+
+Name: intro/whatsnew/WHATISNEW.md
+SHA-256-Digest: 6eZ3MIcH0JRdEigg741Uzre64PLCTgb28PmV7CLFWhI=
+
+Name: icons/github_copilot_intro.png
+SHA-256-Digest: DSU+wbHpjVU3HxHrNSBX/A0YZCGLtMopYhiFmZPNcQw=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$6.class
+SHA-256-Digest: w0fun/fNcxq2IUa27QAH4Ob07oFjGPBDXBjxt7f+cmo=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/RunInTerminalToolAda
+ pter$GetTerminalOutputTool.class
+SHA-256-Digest: 3ZkaH6LztkPsQGIq/kp/O92WAXX2oGA6DIVFHuQjEpc=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatContentViewer$1.class
+SHA-256-Digest: l7Qv0qHhL/xI+NYgxIfzzlAbbp0f/RaMHg1IZd3eW3c=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/CurrentReferencedFile$1.cl
+ ass
+SHA-256-Digest: J/i5O35VTTdP88cHH2HYyUxmIw6PiHbfhllVRHOwHgA=
+
+Name: com/microsoft/copilot/eclipse/ui/dialogs/SignInConfirmDialog.cla
+ ss
+SHA-256-Digest: CZzwVElbP/DOYLYZ5bW1b+WidYJb9ogiOLjE5LQzW0g=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/codemining/LineConte
+ ntGhostText.class
+SHA-256-Digest: uul9lNepuCF1t/hUP0ABb21Uxyy6aU5RBW+9aNa/wHk=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ActionBar$1.class
+SHA-256-Digest: xiqtqpgPhBZDnrytUjtYU685RcxKHeyQDALje9UlKpA=
+
+Name: com/microsoft/copilot/eclipse/ui/quickstart/FeaturePage.class
+SHA-256-Digest: LkEH7rX19/CidC18e38zT0/UxqHoagaGJVo0Ul9jNCI=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ReferencedFile$2.class
+SHA-256-Digest: 47zqWHuLgJ8CSBPmeZArkn84CEaTY1wEVr853cMBVRY=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/UserPreferenceSer
+ vice$2.class
+SHA-256-Digest: Iu1ZfT1ZuK8B3+6Kd1G4Tjuq6W7uwTXGTBzkMXp7cd0=
+
+Name: intro/quickstart/close_hover_light@2x.png
+SHA-256-Digest: 5Q/FiICQlBfRUZL6+3UX+B6QeM+Sj8EHlRgwbpvZGVI=
+
+Name: icons/spinner/2@2x.png
+SHA-256-Digest: nbCyxofMNDen3Na0KArtao1CzoJ39ER2N+tOeBWkCQM=
+
+Name: icons/spinner/6@2x.png
+SHA-256-Digest: jy1Sda6qWqV1YCaK2+4druf+M8XNzgSvv9jIRQFiCk0=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/UserPreferenceSer
+ vice$1.class
+SHA-256-Digest: lTZsrFAhmzHq0Rw6NH0fMMjPHWzu+6OioI+8ztmiykE=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/CompletionManagerLeg
+ acy.class
+SHA-256-Digest: vegVmvrQJvuPRRcAC1udVCYu84YaY5eUsgZb24V3hu4=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/FileToolService$File
+ ChangeProperty.class
+SHA-256-Digest: TdjnZrjw2kGzp8Z4NqAa437UfqhucXkK1Hc8VuYWFn4=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/UserPreferenceSer
+ vice.class
+SHA-256-Digest: 5HM4e5X394IJk1NH5wkUbXxtpSKxi8nSa5QTQv2S4y4=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/RenderingManager.cla
+ ss
+SHA-256-Digest: 3eopRQvQwhu7tEIaCKeNxBKckLEWtB6pn8IwKc8HxT8=
+
+Name: com/microsoft/copilot/eclipse/ui/quickstart/FeaturePage$Feature.
+ class
+SHA-256-Digest: KgY/J3MSgURvgZnYzyJ0kO3BEGAqQL43t+Gl7w+9ZWE=
+
+Name: icons/github_copilot_signed_in.png
+SHA-256-Digest: 0wJTFl/4Qbr+ivG3T6rpyBUbC4M2FjoDw+yNMX/xRu0=
+
+Name: com/microsoft/copilot/eclipse/ui/utils/UiUtils.class
+SHA-256-Digest: s+xPnIkrsaFm8ZrDRZE3breQx59MGwX882O8jad0zxc=
+
+Name: icons/spinner/2.png
+SHA-256-Digest: ezZyXFhXG0djcGi1irffg1KXLQMgDhXhyTSv7NaxX1U=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/viewers/AgentModeViewer.cl
+ ass
+SHA-256-Digest: Z6thXKqET+3Gl1EX3iCmsz1MJSHFW9XgojWstNJaZE0=
+
+Name: com/microsoft/copilot/eclipse/ui/quickstart/FeaturePage$3.class
+SHA-256-Digest: eS5ymjbOC+cT61FvANwgOrrzC/mQcfLAm8Dqd/8AhjI=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/WarnWidget.class
+SHA-256-Digest: irBsGSSZYYx7+UT8QEmx6NxZRxGGMq0wMssV3ex4g18=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ReferencedFile$1.class
+SHA-256-Digest: IDcrxGMlHDsTFJgjO+EliaHsoZ/FiMhrb4JJpD/N4aA=
+
+Name: icons/signin@2x.png
+SHA-256-Digest: wgkeB8ss7E4Xot3JijU4WfHIC/tVtLBpEt71hLHEinY=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/CopilotHandler.class
+SHA-256-Digest: CvrmwrRUtnHsxWCI+XS92iAFGaFskqeaZkxykE9wja8=
+
+Name: icons/chat/eye.png
+SHA-256-Digest: G3+9rFROinJQTm/Ywrvt9Y2Ss/KqCngGv7Wn1j8YZ9c=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/FileChangeSummaryHan
+ dler.class
+SHA-256-Digest: JCrTn0A/MrYFUxW6OhhzXRj5X6lvvVeujSuaCLjdsdA=
+
+Name: com/microsoft/copilot/eclipse/ui/utils/ResourceUtils.class
+SHA-256-Digest: cdCCovj8yxd4tJi7UrN+RmZ/L00qZrJbdREdOPZpXpc=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AgentToolCancelLabel.class
+SHA-256-Digest: dWB0xefVM+pUbEMFXvLoZF/D1SHvbI8IAqCzNmefIVU=
+
+Name: icons/chat/chat_message_user_avatar@2x.png
+SHA-256-Digest: xtm+7q9Slvy9PljsxC6Roq6dhf+NrO2Dj8N69j5lfjc=
+
+Name: icons/message_warning@2x.png
+SHA-256-Digest: mgzXVaRHCoR9Cpk/R/HhcQpqCcVjXqOzSER92eO23eU=
+
+Name: com/microsoft/copilot/eclipse/ui/swt/WrapLabel.class
+SHA-256-Digest: E/9SFe0ExjUjVm50MpxiFFeD1q4Ew6lfDf+1ZgFxrbs=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/ChatCompletionSer
+ vice$1.class
+SHA-256-Digest: mYXg1T+prf1WJR8WZ0YU/geaLRpBIsN6atH2HdGikYE=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileAnnotationHyperlinkDet
+ ector.class
+SHA-256-Digest: uBf3pvSwsmh2lTV1ZUQ2faI9BHdPWsP/4GIm0ZHc6o8=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ErrorWidget.class
+SHA-256-Digest: 7XEd/GZ3VhuNHddNcc2gO3rVKogBQTmNwSyZbtd7luM=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$1.class
+SHA-256-Digest: 1N6SEy3NMi2WYXxFa3jIZDcgfU9MUeWj8d7YNJacQX0=
+
+Name: icons/chat/chat_message_copilot_avatar.png
+SHA-256-Digest: HH+i3oBdMh/0Ux/fijLiyiVVMutNtHiDx2VegtTdJVI=
+
+Name: com/microsoft/copilot/eclipse/ui/dialogs/SignInDialog.class
+SHA-256-Digest: UBPxM5nt+CeILkyfpsqRsbMA1Hxg6lC0JJvkhE4nzsg=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/ShowWhatIsNewHandler.c
+ lass
+SHA-256-Digest: Sb68omkXaDQgzbL6LhU47cAao1eiu1Bj6S1tA1f6Y+g=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/NewConversationListener.cl
+ ass
+SHA-256-Digest: mhnfaPKUyf/L5l9sC2k4gsvvVBV5Kn4VefcaIu9Z3J4=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$Chang
+ edFiles.class
+SHA-256-Digest: 3KKDXU7ZPO5B2NnEpEN/P7V7905jq0JPhh+fQXXkI1k=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileC
+ hangeSummaryTitleBar$2.class
+SHA-256-Digest: rlVMYwoOJ0xRsugSGENEGInFlq5AkwuPtrin/t8qpuU=
+
+Name: com/microsoft/copilot/eclipse/ui/swt/CssConstants.class
+SHA-256-Digest: QtdeWxxkzmFQlaY+DSLhwfMyhYv6yls/9irFABf5iPs=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/MessageListener.class
+SHA-256-Digest: IZhy/i7k0WrreRW6DyR1kB4qUpCksskNYe7jsyr66og=
+
+Name: icons/chat/tools@2x.png
+SHA-256-Digest: eZXAFONvWbzSVTiy52Zajz7UHHm5fHfYYt14plc6aSI=
+
+Name: icons/chat/chatview_icon_code@2x.png
+SHA-256-Digest: hLTwr1CISbuyZ5xcbOiUxQZTGYuMfT7byxG8g0rNJ9I=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/UserTurnWidget.class
+SHA-256-Digest: wM0bUumI6D4DPkGiZL/MooyueDpO/7npGmVAuX4WCEY=
+
+Name: icons/edit_preferences@2x.png
+SHA-256-Digest: HZkxNDZA3qf0NZF2x+GeyD+Nr9Pg2LEoWyWz7kG2kBE=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/GhostText.class
+SHA-256-Digest: 3b3SmYYaFukRp4m1GAYnhh853pCTmlHrS2o5aj7HjX8=
+
+Name: plugin.properties
+SHA-256-Digest: /zxiQGALsffW2ujKdKcDGSG6Y/CNQHwCnLvfqr4AZ7I=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/CustomInstructionPr
+ eferencePage$1.class
+SHA-256-Digest: ncsUpeMD4ud0A28WJriVIvRfYuIJKLClKXW7ceyc8K8=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/CopilotPreferencesP
+ age$1.class
+SHA-256-Digest: YtJd9pic2o6dqeD52l4EaUsh0N6VyD6k/p8mwaaMrmk=
+
+Name: com/microsoft/copilot/eclipse/ui/actions/WhatsNewAction.class
+SHA-256-Digest: iK3VFhbwL4BSanzMMTQAQYsf0GG+iPLE0ABXCMek85I=
+
+Name: intro/whatsnew/0.10.0/confirmation_1.png
+SHA-256-Digest: 82XRyptxpAPqSKCsLa1TIzhOhQZ/ZWDp8DpcnR5FILU=
+
+Name: icons/chat/new_chat@2x.png
+SHA-256-Digest: +bvZpVJl4Knskch/4hyK3Nm2mhpuwXFdF7JZELizXMA=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/TopBanner$3.class
+SHA-256-Digest: UW4XieOTByDYmntKb5HtzEJo1eimvdFC2ZU3xQNhLzM=
+
+Name: icons/signout.png
+SHA-256-Digest: JGspG+O58pnIzUradaEmS5CAX1ifHr7g3WuE3ORXBa0=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/codemining/GhostText
+ Provider.class
+SHA-256-Digest: GiSaei1677vSXto9flV+FjvP3CFl8MBKXtdIeJvKONw=
+
+Name: icons/chat/chatview_icon_not_authorized@2x.png
+SHA-256-Digest: tmdm3LlRtFRg4NVfN9Motvzm9s8PV1fLh4Wlu2WMjxg=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/ShowContextMenuHandler
+ .class
+SHA-256-Digest: L0eZ+S3mPBwIevZO8SENMuTqmz1HPJWIA9Akh++ukHA=
+
+Name: css/dark.css
+SHA-256-Digest: rZ6o+20o/6dmwJ8k4AYrNeMcJyEzfufg+tSzk0tCIok=
+
+Name: icons/github_copilot_error@2x.png
+SHA-256-Digest: 1QcFO8HiSjLJ3XG7rD5urszOfQbn8wYlPpSw8vdJJbQ=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/BlockGhostText.class
+SHA-256-Digest: zdfaoIKXCwylJ0g7motl9Ce5e5gHXJ09F4CUa8fMj0Y=
+
+Name: intro/whatsnew/0.9.0/generate_commit_message_1.png
+SHA-256-Digest: lhx79WrzThmAPIQqJ1T0HRQISFo9+BTpf5WBUDlBjuM=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/WrappableIconLink$1
+ .class
+SHA-256-Digest: 1P7k9cItGdpTxlDhtmoBWiKXDq0nRDk+/chnPS37M4Q=
+
+Name: intro/quickstart/quick_start_completion@2x.png
+SHA-256-Digest: 36Fn4MB/i7eCaZaPbQsBDtoTrAMhe+yBFgf5k/zSpaY=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/OpenQuickStartHandler$
+ QuickStartDialog.class
+SHA-256-Digest: VVf80QSpo1HWDbE6tPZTBVTYB0idIbclyzfcOBSpkdY=
+
+Name: terminal-bundles/com.microsoft.copilot.eclipse.ui.terminal.jar
+SHA-256-Digest: us+Yb343NGrhRjxJPc/axucGPOdAawYNyLQfppOWJow=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/WarnWidget$1.class
+SHA-256-Digest: PNRdnM0J4JmC2AP7IQZdKnF1z++BbCJRgEkBAxuzzs4=
+
+Name: icons/quota/upgrade@2x.png
+SHA-256-Digest: 3R5eU8JT/qAocF66M4cX4LdaEffjYBxhLlhsvXJVSvw=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/TriggerInlineSuggestio
+ nHandler.class
+SHA-256-Digest: 1h8+W8Ni2fhE8nmIQJbFY74xEVwJtLqBOOuV7EcEIL8=
+
+Name: icons/spinner/7.png
+SHA-256-Digest: M+RppBQ+sWfFuw0revVaTA38wnLnzdxAYCBpQ5VMU5Y=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatInputTextViewer.class
+SHA-256-Digest: ZrWcR94jdHqip86TZ6G+ygWLW8mFTW3JQuZPnj/nQGA=
+
+Name: com/microsoft/copilot/eclipse/ui/utils/UiUtils$2.class
+SHA-256-Digest: XJgaBGI2PHG8iovGGZ3T1oXYhlvd1Lr8bUWPKX3sCj0=
+
+Name: com/microsoft/copilot/eclipse/ui/utils/CompletionUtils.class
+SHA-256-Digest: eqXFriOFyaNeR1xMDZp1WulpPM8WTSToHCy3QjoZGEU=
+
+Name: icons/chat/chatview_icon_chat@2x.png
+SHA-256-Digest: tvVHNk21fXJT+L+p3GvpLLeGsCwqcLIxF+Q33PWWXj8=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/EnabledDoNothingHandle
+ r.class
+SHA-256-Digest: k/vUDZ9Gao41yRmbnJbDMq6gXqbJtH57QccMWNZQjhw=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/FileToolBase$1.class
+SHA-256-Digest: rE4TRK+RtJTdirN2y7o5QOyRold14/mqdctnwt+tGec=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/InlineGhostText.clas
+ s
+SHA-256-Digest: 80Qr9r/XQ/hDVUM1U57S7fEDAnYGQDP8C36IbdfEQvs=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/WrappableNoteLabel.
+ class
+SHA-256-Digest: YRGdFr5e68rIM9i6eJ0iL6dA4wNbzqLrWjvtruRWNFA=
+
+Name: icons/message_error@2x.png
+SHA-256-Digest: 6OBPu4rl+nJwkQY2HdZpAzfsKJHuBf9luyPISb0MGZA=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/McpPreferencePage$3
+ .class
+SHA-256-Digest: fOwjP3r3q0dA8vpoxZF4Dsm/NMp5O9Ag+UrNk4mBdKs=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/BaseCompletionManage
+ r.class
+SHA-256-Digest: cjdp4x9nNie92xntlhNx3fJ/MZeOCcYfDUl/lZbhx9o=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ActionBar$SendOrCancelButt
+ onStates.class
+SHA-256-Digest: ujTC/HKIQBiOZ83ChSALn3mLqI27lxwfOmRfZMdYkW8=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AgentStatusLabel$2.class
+SHA-256-Digest: g/jUr6PHb25dYYEwdqkInsaKOWPrKTzQz9VauTfXUw4=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/FileToolBase$Editabl
+ eFileCompareInput.class
+SHA-256-Digest: +F8Wm561tSObEECvCj2dHDNunFgeIykckkaWECP7Des=
+
+Name: icons/chat/chat_message_user_avatar.png
+SHA-256-Digest: tyHQt+yl/SKwjQhZU2M9M12GHzxTF+CBSDSUxjkkSRA=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/TopBanner$1.class
+SHA-256-Digest: pQAS0Ae4n5NzRB7IQ+wg8vlF73IJYH8vnUV6sG03zrg=
+
+Name: icons/chat/tools_disabled.png
+SHA-256-Digest: BR4PDDiOFAsrgnnwGoXJ8Ii+YG731h7gV3jqHx+bxc8=
+
+Name: icons/edit_preferences.png
+SHA-256-Digest: PweCiMmqaOcWxhVipUvjHik01bqUakoZhbkibDsbQ8w=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$3.class
+SHA-256-Digest: MPFUwF8vI3mzkr4Yw4AM60DeK4UxIps5aOzP6+wggXU=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/AvatarService.cla
+ ss
+SHA-256-Digest: fshd8Y/stPpiYtotSuIUEbEksu5FukObFLncdMRu/ws=
+
+Name: icons/github_copilot_error.png
+SHA-256-Digest: QXf9GRA877pVz4gVbI1RcLHL8sL90I2TABJSvEuT5TU=
+
+Name: icons/chat/chatview_icon_loading.png
+SHA-256-Digest: vqyQXUzpqEIH9bjUbOdagVsvqRmILy5uU8UYxAMU0B8=
+
+Name: icons/spinner/8@2x.png
+SHA-256-Digest: xW+kXGOWzMXPC4p8Ok0NPWCnsSMPuUBJ1HjWALSDUdk=
+
+Name: intro/whatsnew/0.11.0/api.mp4
+SHA-256-Digest: dQ4BpeFybl9N9J38TrI9vNbDOtifuh/PdADtablBCgE=
+
+Name: intro/whatsnew/0.11.0/dnd.mp4
+SHA-256-Digest: lD5gMOwYnqI7gIreyCfGblmVCv/kgsdMEi0SmiWVqg8=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar.class
+SHA-256-Digest: TQxR4+nSDGG50eF7KPsgxvUOWGhq7tG27Nfbeh7Nbqw=
+
+Name: icons/spinner/3@2x.png
+SHA-256-Digest: fjw3VwJQ4VB9plNVhxmnIwQIzI/fm+HvfgIBiRHUkGg=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ReferencedFile.class
+SHA-256-Digest: Ewy9tz3XVyuH8HsE2MmuwP8KNZgCScmt1oDD+TNrpw0=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ActionBar.class
+SHA-256-Digest: n0jgW/tAoCA/kYdUFHJprlvs8E478tw0JeviychmQO0=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/McpPreferencePage$2
+ .class
+SHA-256-Digest: XkJugiQ5KMNMDfz8zrdVhqF5sU4OpyyNl70BayOfaTw=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/CopilotPreferenceIn
+ itializer.class
+SHA-256-Digest: PmIYK2LuCaqBZNhb+1aAS8V7zQEmRRcCO1+UUYUf7nw=
+
+Name: com/microsoft/copilot/eclipse/ui/completion/EditorLifecycleListe
+ ner.class
+SHA-256-Digest: ko7VOh9ajN6WcACT4dvCOfRY10EOKRAuB36SNrytyeE=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/OpenUrlHandler.class
+SHA-256-Digest: y7L74NKgAoh8ElgT5a1eNQLk9k+oTNHpNNp5ASO7AC4=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/OpenChatViewHandler.cl
+ ass
+SHA-256-Digest: bxGRfrqm/cVOsxb7WCWAUDh0OBEX06kPZj/QUdfTWHA=
+
+Name: icons/github_copilot_signed_in@2x.png
+SHA-256-Digest: Nw2yyKuP1XmEmB8e+CHdi6OdnAd5QIAKv+n/OGpFXco=
+
+Name: icons/chat/send.png
+SHA-256-Digest: sEosxV7UROVW1E3YB/AarCsBiyo3i2juMkIWUGvZ5xg=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/ChatAssistProcessor.class
+SHA-256-Digest: Llf6wj5A7pzOUk4IIE+uoYd75AkXQ4VQouqRRIgVTBo=
+
+Name: com/microsoft/copilot/eclipse/ui/preferences/LanguageServerSetti
+ ngManager.class
+SHA-256-Digest: pUnv5y6Mbcx7zCEJ1AdAcAglvNSLLP0srZfiiq3zK/4=
+
+Name: com/microsoft/copilot/eclipse/ui/handlers/ShowMenuBarMenuHandler
+ .class
+SHA-256-Digest: PsmB+fpxJDCy0WTbaarnxuYaBFBQvypGjmipXPq2MrA=
+
+Name: com/microsoft/copilot/eclipse/ui/UiConstants.class
+SHA-256-Digest: QfhAz9nYq7fvjUPWBUpL7Q3MTXzSpeYjs4aHQ+9zEOE=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AddContextButton$1.class
+SHA-256-Digest: 9j/lxX78BCA6IiCPGo5AJbLjFSrwZS2jQ6eqFs9PrY4=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AgentStatusLabel.class
+SHA-256-Digest: CK2vh3mD83lBwftJzQMS+NPnKY7e2xvkCRwEeh1DMUk=
+
+Name: icons/spinner/3.png
+SHA-256-Digest: zIC7qibNrBYcqT3o1gr9b1FX8YuHiSROqSC1zdtwcco=
+
+Name: intro/quickstart/close_hover_light.png
+SHA-256-Digest: daiZ+lXzsoEgRPQfihcL1C6YrILpNBBa6AStEVRgMrM=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileC
+ hangeSummaryTitleBar$3.class
+SHA-256-Digest: Qlw2YCmJPVSOYBi/qsisdEsfHBMhxvW8gH1IigbCP64=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/DragReferenceManager.class
+SHA-256-Digest: 6VHMjdJu/Ln5EjOyzm5MfY8pP/yeWeIc8eSUEwbtQ0k=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/tools/CreateFileTool.class
+SHA-256-Digest: iSutbtXzpV2F2C3h6XVDRj9v8VcE7sd+dB9F/bqzP80=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/FileChangeSummaryBar$FileR
+ ow$4.class
+SHA-256-Digest: QYrH+ZQjIfPgsx9r+oTTgECEfOhsUUMvD55RnSoikyk=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/services/AgentToolService.
+ class
+SHA-256-Digest: Dl2dHqoGVeQPGLb9rSFRXHtoqbctOIZjtw80PNI3g14=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/InvokeToolConfirmationDial
+ og.class
+SHA-256-Digest: aKNyygwsRqcCDQHrldEWmj10Owc3V/fwo2+1COqk2ks=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/TopBanner$2.class
+SHA-256-Digest: n+bJxNG6WLUyakjZJQk8h3ewe36v7KuT6BXpNM9h0QE=
+
+Name: com/microsoft/copilot/eclipse/ui/chat/AgentStatusLabel$1.class
+SHA-256-Digest: qptvMSO5kMw/EyvMhc0x9e539qCaO4v3Mivqhv9Z0YI=
+
+Name: intro/whatsnew/0.11.0/light_1.jpg
+SHA-256-Digest: y62+cldTWTigecQ9jMJKjvdXgz3a9TgQDreRpwnZC7k=
+
